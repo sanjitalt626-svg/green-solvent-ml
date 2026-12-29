@@ -1,8 +1,14 @@
 # Machine Learning Screening of Green Industrial Solvents Using Molecular Descriptors
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://green-solvent-ml-4upafm4k8d8nrti9yz9asd.streamlit.app/)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sanjitalt626-svg/green-solvent-ml/blob/main/notebooks/Green_Solvent_Screening_Colab.ipynb)
+
 A reproducible computational chemical engineering study in two parts: a
 research pipeline that runs in Google Colab, and an interactive Streamlit app
 for screening candidate solvents.
+
+**Live app:** <https://green-solvent-ml-4upafm4k8d8nrti9yz9asd.streamlit.app/>
+— screen any solvent by SMILES, batch-screen a CSV, or browse the CHEM21 dataset.
 
 **The research question:** how much of the CHEM21 green-solvent classification
 is recoverable from molecular structure alone?

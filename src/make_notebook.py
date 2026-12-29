@@ -3,7 +3,7 @@
 import json
 from pathlib import Path
 
-REPO = "https://github.com/YOUR-USERNAME/green-solvent-ml"
+REPO = "https://github.com/sanjitalt626-svg/green-solvent-ml"
 
 
 def md(src: str) -> dict:
@@ -77,7 +77,7 @@ import os, sys
 from pathlib import Path
 
 LOCAL = False          # True if running inside a local clone
-REPO_URL = "{REPO}"    # <-- change to your fork once you push it
+REPO_URL = "{REPO}"
 
 if LOCAL:
     PROJECT = Path.cwd().parent if Path.cwd().name == "notebooks" else Path.cwd()
@@ -92,9 +92,9 @@ print("Exists:", PROJECT.exists())
     ),
     md(
         """
-> **If the clone above did not work** (because you have not pushed the
-> repository yet), the next cell writes the two files the notebook needs
-> directly, so the notebook is self-contained either way.
+> **If the clone above did not work**, the next cell falls back to creating the
+> project directories locally, so the notebook degrades gracefully instead of
+> failing outright.
         """
     ),
     code(
