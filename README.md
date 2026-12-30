@@ -10,6 +10,14 @@ for screening candidate solvents.
 **Live app:** <https://green-solvent-ml-4upafm4k8d8nrti9yz9asd.streamlit.app/>
 — screen any solvent by SMILES, batch-screen a CSV, or browse the CHEM21 dataset.
 
+**The paper:** [*Which Axes of Solvent Greenness Are Learnable from Molecular
+Structure? A Machine-Learning Audit of the CHEM21 Solvent Selection
+Guide*](paper/Green_Solvent_Paper.pdf) — the full write-up, with the
+diagnostics (y-scrambling, nested CV, leave-one-chemical-family-out
+validation, landscape roughness) and the expert-override ceiling that bounds
+any structure-based model of this guide at 77.6% exact accuracy. Source and
+analysis scripts in [`paper/`](paper/).
+
 **The research question:** how much of the CHEM21 green-solvent classification
 is recoverable from molecular structure alone?
 
@@ -71,6 +79,10 @@ green-solvent-ml/
 │   ├── descriptors.py             RDKit descriptors (shared by pipeline + app)
 │   ├── pipeline.py                train, evaluate, export figures + model
 │   └── make_notebook.py           regenerates the Colab notebook
+├── paper/
+│   ├── manuscript.md              the paper, source of record
+│   ├── Green_Solvent_Paper.pdf    typeset, with all 11 figures
+│   └── *.py, results/, figures/   the paper's own analyses
 ├── notebooks/
 │   └── Green_Solvent_Screening_Colab.ipynb
 ├── app/
