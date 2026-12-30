@@ -1,6 +1,6 @@
 ---
 title: "Which Axes of Solvent Greenness Are Learnable from Molecular Structure? A Machine-Learning Audit of the CHEM21 Solvent Selection Guide"
-author: "Sanjit Siddhiram Kodebattula"
+author: "Sanjit Siddhiram Kodebattula — Indus International School of Hyderabad"
 date: "December 2026"
 ---
 
@@ -8,6 +8,8 @@ date: "December 2026"
 ## A Machine-Learning Audit of the CHEM21 Solvent Selection Guide
 
 **Sanjit Siddhiram Kodebattula**
+
+*Indus International School of Hyderabad, Hyderabad, India*
 
 ---
 
