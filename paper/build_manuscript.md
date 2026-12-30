@@ -742,8 +742,8 @@ Society of Chemistry; reuse beyond private study may require permission.
 Sanjit Siddhiram Kodebattula conceived the study, directed the work and is
 responsible for its content.
 
-*AI assistance: [to be completed by the author in the form the receiving
-institution or journal requires].*
+*AI assistance: code, analysis, figures and draft were produced with Claude
+(Anthropic), directed by the author.*
 
 ---
 
