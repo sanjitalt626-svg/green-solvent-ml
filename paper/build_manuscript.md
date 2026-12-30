@@ -1,7 +1,7 @@
 # Which Axes of Solvent Greenness Are Learnable from Molecular Structure?
 ## A Machine-Learning Audit of the CHEM21 Solvent Selection Guide
 
-**[Author name], [affiliation]**
+**Sanjit Siddhiram Kodebattula**
 
 ---
 
@@ -737,9 +737,11 @@ Society of Chemistry; reuse beyond private study may require permission.
 
 ## Author contributions and disclosure
 
-[To be completed by the author. Any use of AI assistance in the code,
-analysis, figures or text should be disclosed here in the form the receiving
-institution or journal requires.]
+Sanjit Siddhiram Kodebattula conceived the study, directed the work and is
+responsible for its content.
+
+*AI assistance: [to be completed by the author in the form the receiving
+institution or journal requires].*
 
 ---
 

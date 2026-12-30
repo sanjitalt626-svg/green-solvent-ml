@@ -34,7 +34,7 @@ printed digits.
 ## Rebuilding the PDF
 
 ```bash
-pandoc build_manuscript.md -o Green_Solvent_Paper.docx --toc --toc-depth=2 \
+pandoc build_manuscript.md -o Green_Solvent_Paper.docx \
   --resource-path=.:..:../results
 libreoffice --headless --convert-to pdf Green_Solvent_Paper.docx --outdir .
 ```
@@ -46,6 +46,5 @@ libreoffice --headless --convert-to pdf Green_Solvent_Paper.docx --outdir .
 2. ~~Retrieve the published correction, DOI 10.1039/C5GC90049B~~ — done: it
    revises pyridine's Safety score and DME's Health score, and both already
    match in `data/solvents_chem21.csv`.
-3. Fill in the author line and the "Author contributions and disclosure"
-   section, including disclosure of any AI assistance in the form the receiving
-   institution or journal requires.
+3. Complete the AI-assistance line in "Author contributions and disclosure",
+   in the form the receiving institution or journal requires.
