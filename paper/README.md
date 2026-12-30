@@ -46,5 +46,6 @@ libreoffice --headless --convert-to pdf Green_Solvent_Paper.docx --outdir .
 2. ~~Retrieve the published correction, DOI 10.1039/C5GC90049B~~ — done: it
    revises pyridine's Safety score and DME's Health score, and both already
    match in `data/solvents_chem21.csv`.
-3. Complete the AI-assistance line in "Author contributions and disclosure",
-   in the form the receiving institution or journal requires.
+3. If the receiving institution or journal wants a different form of words for
+   the AI-assistance disclosure, edit that line in "Author contributions and
+   disclosure" to match.
