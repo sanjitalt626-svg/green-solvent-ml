@@ -43,8 +43,9 @@ libreoffice --headless --convert-to pdf Green_Solvent_Paper.docx --outdir .
 
 1. Verify the CHEM21 label table against the primary paper or its supplementary
    spreadsheet (see `../data/DATA_CARD.md` and Section 3.1 of the manuscript).
-2. Retrieve the published correction, DOI 10.1039/C5GC90049B, and check that no
-   score used here was superseded.
+2. ~~Retrieve the published correction, DOI 10.1039/C5GC90049B~~ — done: it
+   revises pyridine's Safety score and DME's Health score, and both already
+   match in `data/solvents_chem21.csv`.
 3. Fill in the author line and the "Author contributions and disclosure"
    section, including disclosure of any AI assistance in the form the receiving
    institution or journal requires.

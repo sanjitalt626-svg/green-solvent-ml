@@ -204,9 +204,13 @@ Three provenance points are stated plainly because they bound what this study
 can claim. (i) The primary article's own methodology section applies the scoring
 to 53 classical solvents; the 76 entries used here include the guide's less
 classical solvents as reproduced by [2]. (ii) A published correction to the
-original article exists [10]; its content could not be retrieved during this
-work, so the possibility that one or more scores used here are superseded cannot
-be excluded. (iii) The transcription has not been checked against the
+original article exists [10]. It was retrieved and checked: it moves the
+GHS flash-point boundary between H225 and H226 from 24 °C to 23 °C, and
+consequently revises pyridine's Safety score from 4 to 3 and DME's Health score
+from 10 to 9. Both of the affected solvents are in this dataset and both
+already carry the corrected values (pyridine S = 3, DME H = 9), because the
+reproduction used here [2] is post-correction. No other score in the guide is
+affected. (iii) The transcription has not been checked against the
 publisher's supplementary spreadsheet, which was unreachable from the working
 environment. **Any downstream use should verify the label table against the
 primary source.** No physical property (boiling point, density, flash point) is
@@ -660,10 +664,11 @@ Stated in full, because several of them bound the conclusions above.
    cross-validated. Cross-validation is not an external test, and the
    leave-one-family-out result (Section 5.4) should be read as the better proxy
    for field performance.
-3. **Label provenance unverified against the primary source.** See Section 3.1:
-   the transcription comes from an authorised reproduction [2], the publisher's
-   supplementary file was unreachable, and a published correction [10] could not
-   be retrieved.
+3. **Label provenance only partly verified.** See Section 3.1: the
+   transcription comes from an authorised reproduction [2] and has not been
+   checked against the publisher's supplementary spreadsheet, which was
+   unreachable from the working environment. The published correction [10] *was*
+   retrieved, and the two scores it revises already match in this dataset.
 4. **Labels are a 2016 regulatory snapshot.** Hazard classifications change;
    NMP and DMF in particular have been subject to regulatory action since.
 5. **2D descriptors only.** No conformers, no quantum-chemical properties, no
@@ -792,7 +797,7 @@ Its Impact on Modellability", arXiv:2207.09250.
 and P. J. Dunn, "Correction: CHEM21 selection guide of classical- and less
 classical-solvents", *Green Chemistry*, 2015, **17**, 4848. DOI:
 [10.1039/C5GC90049B](https://doi.org/10.1039/C5GC90049B)
-*(Content not retrievable during this work; see Section 3.1.)*
+*(Retrieved and checked against the dataset; see Section 3.1.)*
 
 ---
 
