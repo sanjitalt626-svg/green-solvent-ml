@@ -1,0 +1,49 @@
+{
+  "binary_red_band": {
+    "score_safety": {
+      "n_positive": 11,
+      "auc": 0.765,
+      "null_mean": 0.49,
+      "null_sd": 0.118,
+      "n_permutations": 150,
+      "n_trees": 400,
+      "p_value": 0.0132
+    },
+    "score_health": {
+      "n_positive": 21,
+      "auc": 0.719,
+      "null_mean": 0.498,
+      "null_sd": 0.107,
+      "n_permutations": 150,
+      "n_trees": 400,
+      "p_value": 0.0265
+    },
+    "score_environment": {
+      "n_positive": 24,
+      "auc": 0.812,
+      "null_mean": 0.513,
+      "null_sd": 0.098,
+      "n_permutations": 150,
+      "n_trees": 400,
+      "p_value": 0.0066
+    }
+  },
+  "rogi": {
+    "score_safety": {
+      "ecfp4_tanimoto": 0.048,
+      "descriptor_euclidean": 0.234
+    },
+    "score_health": {
+      "ecfp4_tanimoto": 0.077,
+      "descriptor_euclidean": 0.271
+    },
+    "score_environment": {
+      "ecfp4_tanimoto": 0.048,
+      "descriptor_euclidean": 0.179
+    },
+    "score_worst": {
+      "ecfp4_tanimoto": 0.042,
+      "descriptor_euclidean": 0.181
+    }
+  }
+}

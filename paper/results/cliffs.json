@@ -1,0 +1,108 @@
+{
+  "n_pairs": 2850,
+  "pairs_tanimoto_ge_0.4": {
+    "n": 62,
+    "mean_d_safety": 1.63,
+    "mean_d_health": 1.81,
+    "mean_d_env": 1.29,
+    "frac_d_health_ge_4": 0.21
+  },
+  "pairs_tanimoto_ge_0.5": {
+    "n": 30,
+    "mean_d_safety": 1.8,
+    "mean_d_health": 1.87,
+    "mean_d_env": 1.47,
+    "frac_d_health_ge_4": 0.167
+  },
+  "pairs_tanimoto_ge_0.6": {
+    "n": 8,
+    "mean_d_safety": 1.75,
+    "mean_d_health": 2.0,
+    "mean_d_env": 0.75,
+    "frac_d_health_ge_4": 0.375
+  },
+  "all_pairs": {
+    "mean_d_safety": 2.7,
+    "mean_d_health": 3.0,
+    "mean_d_env": 2.0,
+    "frac_d_health_ge_4": 0.392
+  },
+  "spearman_d_safety": {
+    "rho": -0.146,
+    "p": 5.4296253406548846e-15
+  },
+  "spearman_d_health": {
+    "rho": -0.097,
+    "p": 1.9785018945412564e-07
+  },
+  "spearman_d_env": {
+    "rho": -0.149,
+    "p": 1.0761480646880573e-15
+  },
+  "health_cliffs": [
+    {
+      "a": "Hexane",
+      "b": "Heptane",
+      "tanimoto": 0.875,
+      "d_safety": 2,
+      "d_health": 5,
+      "d_env": 0
+    },
+    {
+      "a": "Hexane",
+      "b": "Pentane",
+      "tanimoto": 0.75,
+      "d_safety": 0,
+      "d_health": 4,
+      "d_env": 0
+    },
+    {
+      "a": "Acetic acid",
+      "b": "Acetone",
+      "tanimoto": 0.625,
+      "d_safety": 2,
+      "d_health": 4,
+      "d_env": 2
+    },
+    {
+      "a": "Acetic anhydride",
+      "b": "Methyl acetate",
+      "tanimoto": 0.538,
+      "d_safety": 2,
+      "d_health": 4,
+      "d_env": 2
+    },
+    {
+      "a": "Toluene",
+      "b": "Xylenes (p-xylene)",
+      "tanimoto": 0.583,
+      "d_safety": 1,
+      "d_health": 4,
+      "d_env": 2
+    },
+    {
+      "a": "Hexane",
+      "b": "n-Butanol",
+      "tanimoto": 0.5,
+      "d_safety": 5,
+      "d_health": 3,
+      "d_env": 4
+    },
+    {
+      "a": "NMP",
+      "b": "DMPU",
+      "tanimoto": 0.524,
+      "d_safety": 0,
+      "d_health": 3,
+      "d_env": 0
+    },
+    {
+      "a": "1,3-Propanediol",
+      "b": "n-Butanol",
+      "tanimoto": 0.5,
+      "d_safety": 2,
+      "d_health": 3,
+      "d_env": 4
+    }
+  ]
+}

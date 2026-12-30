@@ -1,0 +1,257 @@
+{
+  "override_ceiling": {
+    "n_overruled": 17,
+    "frac_overruled": 0.2236842105263158,
+    "default_exact_accuracy": 0.7763157894736842,
+    "default_within_one": 0.9736842105263158,
+    "default_balanced_accuracy": 0.6417155425219941,
+    "override_by_true_class": {
+      "Highly Hazardous": 8,
+      "Hazardous": 3,
+      "Problematic": 3,
+      "Recommended": 3
+    }
+  },
+  "bootstrap_ci": {
+    "exact": {
+      "point": null,
+      "lo": 0.42105263157894735,
+      "hi": 0.6447368421052632
+    },
+    "within_one": {
+      "point": null,
+      "lo": 0.8552631578947368,
+      "hi": 0.9736842105263158
+    },
+    "balanced": {
+      "point": 0.48338908809189,
+      "lo": 0.36075702351865513,
+      "hi": 0.6093787202380953
+    }
+  },
+  "out_of_fold": {
+    "exact": 0.5394736842105263,
+    "within_one": 0.9210526315789473,
+    "balanced": 0.4847140762463343
+  },
+  "safety_critical": {
+    "n_hazardous_or_worse": 23,
+    "n_called_recommended": 3,
+    "frac_called_recommended": 0.13043478260869565,
+    "n_highly_hazardous_called_recommended": 1
+  },
+  "y_scrambling": {
+    "observed": 0.5534920634920635,
+    "null_mean": 0.2543869047619048,
+    "null_sd": 0.049631876577015094,
+    "null_p95": 0.3411904761904762,
+    "n_permutations": 500,
+    "p_value": 0.001996007984031936
+  },
+  "nested_cv": {
+    "balanced_accuracy": 0.5392460317460317,
+    "sd": 0.11115917327859563
+  },
+  "leave_one_family_out": {
+    "families_held_out": [
+      "acid",
+      "alcohol",
+      "alkane",
+      "amide",
+      "arene",
+      "carbonate",
+      "ester",
+      "ether",
+      "halo-alkane",
+      "ketone"
+    ],
+    "n_solvents": 58,
+    "exact": 0.4482758620689655,
+    "within_one": 0.8103448275862069,
+    "balanced": 0.32476076555023925,
+    "random_cv_exact_same_subset": 0.6206896551724138
+  },
+  "learning_curve": [
+    {
+      "frac": 0.3,
+      "n": 23,
+      "balanced": 0.3533333333333333,
+      "sd": 0.10423738340329458
+    },
+    {
+      "frac": 0.45,
+      "n": 35,
+      "balanced": 0.4200555555555555,
+      "sd": 0.07433976886275542
+    },
+    {
+      "frac": 0.6,
+      "n": 46,
+      "balanced": 0.4366428571428571,
+      "sd": 0.09816064303871357
+    },
+    {
+      "frac": 0.75,
+      "n": 56,
+      "balanced": 0.42896031746031743,
+      "sd": 0.050917623077713504
+    },
+    {
+      "frac": 0.9,
+      "n": 69,
+      "balanced": 0.46118783068783065,
+      "sd": 0.04302414014936857
+    },
+    {
+      "frac": 1.0,
+      "n": 76,
+      "balanced": 0.48943903318903326,
+      "sd": 0.0
+    }
+  ],
+  "regression_recheck": {
+    "score_safety": {
+      "r2": 0.3993076923076925,
+      "mae": 1.2901644736842104,
+      "mean_baseline_mae": 1.9051246537396118,
+      "target_sd": 2.4294970961807874
+    },
+    "score_health": {
+      "r2": -0.06068271323651686,
+      "mae": 2.2042269736842104,
+      "mean_baseline_mae": 2.3545706371191137,
+      "target_sd": 2.717939105729953
+    },
+    "score_environment": {
+      "r2": 0.22290477903092143,
+      "mae": 1.3406743421052632,
+      "mean_baseline_mae": 1.5706371191135735,
+      "target_sd": 1.8404328247605615
+    },
+    "score_worst": {
+      "r2": 0.12681581229340622,
+      "mae": 1.4717269736842105,
+      "mean_baseline_mae": 1.6703601108033241,
+      "target_sd": 2.008403398355598
+    }
+  },
+  "health_worst_misses": [
+    {
+      "name": "1,3-Propanediol",
+      "true": 1.0,
+      "pred": 7.45,
+      "err": 6.45,
+      "class": "Problematic"
+    },
+    {
+      "name": "Benzene",
+      "true": 10.0,
+      "pred": 4.01,
+      "err": -5.99,
+      "class": "Highly Hazardous"
+    },
+    {
+      "name": "Sulfolane",
+      "true": 9.0,
+      "pred": 3.01,
+      "err": -5.99,
+      "class": "Hazardous"
+    },
+    {
+      "name": "DMSO",
+      "true": 1.0,
+      "pred": 6.86,
+      "err": 5.86,
+      "class": "Problematic"
+    },
+    {
+      "name": "Tetrahydrofurfuryl alcohol",
+      "true": 9.0,
+      "pred": 3.24,
+      "err": -5.76,
+      "class": "Hazardous"
+    },
+    {
+      "name": "2-Methoxyethanol",
+      "true": 9.0,
+      "pred": 3.26,
+      "err": -5.74,
+      "class": "Hazardous"
+    },
+    {
+      "name": "Water",
+      "true": 1.0,
+      "pred": 6.14,
+      "err": 5.14,
+      "class": "Recommended"
+    },
+    {
+      "name": "Pyridine",
+      "true": 2.0,
+      "pred": 6.89,
+      "err": 4.89,
+      "class": "Hazardous"
+    },
+    {
+      "name": "DME",
+      "true": 9.0,
+      "pred": 4.67,
+      "err": -4.33,
+      "class": "Hazardous"
+    },
+    {
+      "name": "Glycol diacetate",
+      "true": 1.0,
+      "pred": 5.24,
+      "err": 4.24,
+      "class": "Recommended"
+    }
+  ],
+  "neighbour_pairs": [
+    {
+      "a": "Benzene",
+      "b": "Cyclohexane",
+      "tanimoto": 0.0,
+      "health_a": 10,
+      "health_b": 3,
+      "class_a": "Highly Hazardous",
+      "class_b": "Problematic"
+    },
+    {
+      "a": "Benzene",
+      "b": "Toluene",
+      "tanimoto": 0.2727272727272727,
+      "health_a": 10,
+      "health_b": 6,
+      "class_a": "Highly Hazardous",
+      "class_b": "Problematic"
+    },
+    {
+      "a": "Chloroform",
+      "b": "Dichloromethane",
+      "tanimoto": 0.14285714285714285,
+      "health_a": 7,
+      "health_b": 7,
+      "class_a": "Highly Hazardous",
+      "class_b": "Hazardous"
+    },
+    {
+      "a": "NMP",
+      "b": "Cyclohexanone",
+      "tanimoto": 0.2727272727272727,
+      "health_a": 9,
+      "health_b": 2,
+      "class_a": "Hazardous",
+      "class_b": "Problematic"
+    },
+    {
+      "a": "Hexane",
+      "b": "Heptane",
+      "tanimoto": 0.875,
+      "health_a": 7,
+      "health_b": 2,
+      "class_a": "Hazardous",
+      "class_b": "Problematic"
+    }
+  ]
+}
