@@ -514,6 +514,16 @@ reason to look closer, never a clearance to use a solvent.
     with tab_about:
         st.subheader("Method")
 
+        st.info(
+            "The full write-up is published as a paper: "
+            "[*Which Axes of Solvent Greenness Are Learnable from Molecular "
+            "Structure? A Machine-Learning Audit of the CHEM21 Solvent "
+            "Selection Guide*]"
+            "(https://github.com/sanjitalt626-svg/green-solvent-ml/blob/main/"
+            "paper/Green_Solvent_Paper.pdf)",
+            icon=":material/article:",
+        )
+
         # Everything quoted below is read from the trained model bundle, so the
         # write-up can never drift away from the measured numbers.
         cm = bundle.get("classification_metrics") or {}
